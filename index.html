@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mening Parallax Saytim</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial;
+      }
+
+      .fon {
+        height: 100vh;
+        background: url("https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80");
+        background-attachment: fixed;
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .matn {
+        padding: 70px 20px;
+        text-align: center;
+        font-size: 18px;
+        line-height: 1.8;
+      }
+
+      .oq {
+        background: white;
+      }
+      .qora {
+        background: #111;
+        color: white;
+      }
+
+      @media (prefers-reduced-motion: reduce), (max-width: 768px) {
+        .fon {
+          background-attachment: scroll;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="fon">
+      <h1
+        style="color: white; font-size: 50px; text-shadow: 3px 3px 10px black"
+      >
+        Salom!
+      </h1>
+    </div>
+
+    <div class="matn oq">
+      <h2>Birinchi qism</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate
+        maiores necessitatibus amet adipisci sed natus ipsa! Voluptatibus
+        laborum nostrum laudantium vitae tempora eos, nemo fugit odio odit.
+        Velit, facilis voluptatum!
+      </p>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas
+        perspiciatis eaque nostrum sit similique possimus quos, enim pariatur
+        culpa perferendis! Maiores facilis ullam provident quas laudantium
+        ducimus omnis ut adipisci!
+      </p>
+    </div>
+
+    <div class="fon"></div>
+
+    <div class="matn qora">
+      <h2>Ikkinchi qism</h2>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sequi dolor
+        nostrum porro laboriosam eos deleniti cum ducimus nesciunt voluptatem
+        facilis magnam ipsa eius error optio officia dolores praesentium, quos
+        odio!
+      </p>
+      <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perferendis
+        quod aliquid suscipit, quos placeat aspernatur modi! Atque minus aliquam
+        aperiam, ipsum quos maiores illum culpa nesciunt quisquam, nobis maxime
+        fuga!
+      </p>
+    </div>
+
+    <div class="fon"></div>
+
+    <div class="matn oq">
+      <h2>Oxirgi</h2>
+      <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Tempore sint
+        minus blanditiis, laudantium explicabo similique animi suscipit fugiat
+        doloremque! Quasi eveniet fuga impedit numquam tempora deserunt esse
+        quos deleniti laudantium?
+      </p>
+    </div>
+  </body>
+</html>
